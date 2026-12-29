@@ -11,7 +11,11 @@ function createFormation($connexion, $values) {
     $smt = $connexion->prepare($sql);
     $smt->execute($values);
 
+    session_start();
+
     header("location: ./../../pages/formation.php");
+
+
 }
 
 createFormation($connexion, [$titre, $description]);

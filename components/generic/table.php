@@ -5,9 +5,9 @@
 
 <div class="max-w-5xl mx-auto p-6 mt-10">
 
-        <h1 class="text-2xl font-bold text-gray-800 mb-6">
+        <h2 class="text-2xl font-bold text-gray-800 mb-6">
             Liste des <?= $tableName['table'] ?>
-        </h1>
+        </h2>
 
         <div class="overflow-x-auto bg-white rounded-lg shadow">
 

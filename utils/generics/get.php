@@ -1,9 +1,8 @@
 <?php
 
 
-
 function getApprenants($connexion, $tableName) {
-     $jointure = "";    
+    $jointure = "";    
     if (isset($tableName['join'])) {
         $jointure = "inner JOIN " .
          $tableName["join"] .
@@ -12,6 +11,7 @@ function getApprenants($connexion, $tableName) {
            " = " . $tableName["join"] . ".id"; 
     }
     $sql = "SELECT * FROM " . $tableName["table"] . " ". $jointure;
+
     $smt = $connexion->prepare($sql);
     $smt->execute();
 
